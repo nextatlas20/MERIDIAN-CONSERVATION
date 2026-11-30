@@ -1,0 +1,38 @@
+{
+  "cutoff": "2037-06-30T17:00Z",
+  "object_count": 4,
+  "assets": [
+    {
+      "object_id": "ART-110",
+      "gallery": "Textile Bay",
+      "observed_at": "2037-06-30T17:00Z",
+      "condition": "URGENT",
+      "priority": 5,
+      "state": "ESCALATE"
+    },
+    {
+      "object_id": "ART-101",
+      "gallery": "East Hall",
+      "observed_at": "2037-06-29T14:20Z",
+      "condition": "URGENT",
+      "priority": 4,
+      "state": "ESCALATE"
+    },
+    {
+      "object_id": "ART-103",
+      "gallery": "Print Room",
+      "observed_at": "2037-06-24T16:40Z",
+      "condition": "URGENT",
+      "priority": 2,
+      "state": "ESCALATE"
+    },
+    {
+      "object_id": "ART-107",
+      "gallery": "North Wing",
+      "observed_at": "2037-06-29T11:00Z",
+      "condition": "WATCH",
+      "priority": 4,
+      "state": "SCHEDULE"
+    }
+  ]
+}
